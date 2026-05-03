@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Kids Summer Camp 2026</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Comic Sans MS',cursive;
+background:linear-gradient(270deg,#ff9a9e,#fad0c4,#a1c4fd,#c2e9fb);
+background-size:800% 800%;
+animation:bg 12s infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* HERO */
+.hero{
+background:linear-gradient(to right,#ff512f,#dd2476);
+color:white;
+text-align:center;
+padding:50px;
+border-radius:0 0 40px 40px;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.tag{
+font-size:22px;
+margin-top:10px;
+}
+
+/* CONTAINER */
+.container{
+padding:20px;
+display:flex;
+flex-wrap:wrap;
+}
+
+/* CARD */
+.card{
+flex:1;
+min-width:280px;
+margin:15px;
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,0.3);
+backdrop-filter:blur(15px);
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+gap:10px;
+}
+
+.box{
+background:white;
+padding:10px;
+border-radius:15px;
+text-align:center;
+transition:0.3s;
+}
+
+.box:hover{
+background:#ffe082;
+transform:scale(1.1);
+}
+
+/* BUTTON */
+button{
+background:#ff4081;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#f50057;
+transform:scale(1.1);
+}
+
+/* FLOATING CARTOONS */
+.cartoon{
+position:absolute;
+width:80px;
+animation:float 4s infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero h1{font-size:28px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- FLOATING CARTOONS -->
+<img class="cartoon" style="top:60px;left:20px;" src="https://cdn-icons-png.flaticon.com/512/3468/3468377.png">
+<img class="cartoon" style="top:80px;right:20px;" src="https://cdn-icons-png.flaticon.com/512/3468/3468373.png">
+
+<!-- HERO -->
+<div class="hero">
+<h1>🌞 Kids Summer Camp 2026</h1>
+<div class="tag">🎉 Learn • Play • Grow</div>
+<p>📅 20 May - 30 May | 📍 Noida</p>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+<!-- CAMP INFO -->
+<div class="card">
+<h2>📊 Camp Info</h2>
+<p>⏰ 10 AM - 1 PM</p>
+<p>👶 Age: 5 - 12 Years</p>
+<p>💰 Fee: ₹1500</p>
+</div>
+
+<!-- ACTIVITIES -->
+<div class="card">
+<h2>🎯 Activities</h2>
+<div class="grid">
+<div class="box">🧘 Yoga</div>
+<div class="box">🍳 Cooking</div>
+<div class="box">🤖 AI Intro</div>
+<div class="box">🎮 Games</div>
+<div class="box">🏕 Adventure</div>
+<div class="box">🛡 Safety</div>
+</div>
+</div>
+
+<!-- CAMP HEAD -->
+<div class="card">
+<h2>👩 Camp Head</h2>
+<p><b>Sikha Gupta</b></p>
+<p>📞 9065077429</p>
+<p>📧 sikhapgmn@gmail.com</p>
+<p>📍 Gaur Sports Wood, Noida</p>
+</div>
+
+<!-- REGISTER -->
+<div class="card">
+<h2>📝 Register</h2>
+
+<iframe 
+src="https://docs.google.com/forms/d/e/1FAIpQLSfgSnMAIE-1dv3xweA1Txi_o-hULwQL_om-nyLioGwlQjfaGQ/viewform?embedded=true"
+width="100%" 
+height="400" 
+frameborder="0">
+</iframe>
+
+</div>
+
+</div>
+
+</body>
+</html>
